@@ -1,7 +1,7 @@
 # reddit-rss
 
 > [!WARNING]
-> **Project Paused (November 2026):** Development is paused because every free, cloud-hosted path to live comments on the two long-running 2021 megathreads (`itchio-megathread` and `exiled-giveaways-megathread`) is currently blocked at the platform level (Reddit killed native `.rss`, blocks `.json` with `403`, returns `500` on self-service OAuth `prefs/apps`, and removed monotonic comment IDs on October 21, 2026, stopping Arctic Shift from crawling those 2021 threads). `freegamefindings-new.xml` still updates via Arctic Shift. See [`docs/010-megathread-audit-and-options-ruled-out.md`](./docs/010-megathread-audit-and-options-ruled-out.md) for full details.
+> **Project Paused (November 2026):** Development is paused and the **Update Reddit RSS Feed** GitHub Actions workflow is disabled (while **Keepalive** remains active) because every free, cloud-hosted path to live comments on the two long-running 2021 megathreads (`itchio-megathread` and `exiled-giveaways-megathread`) is currently blocked at the platform level (Reddit killed native `.rss`, blocks `.json` with `403`, returns `500` on self-service OAuth `prefs/apps`, and removed monotonic comment IDs on October 21, 2026, stopping Arctic Shift from crawling those 2021 threads). For main `r/FreeGameFindings` posts in the meantime, `/u/StOoPiD_U` recommends the official Bluesky RSS feed (`https://bsky.app/profile/freegamefindings.bsky.social/rss`). See [`docs/010-megathread-audit-and-options-ruled-out.md`](./docs/010-megathread-audit-and-options-ruled-out.md) for full details.
 
 Automated RSS 2.0 feed generator for Reddit subreddits and megathread comments, built with Python, the Arctic Shift API, GitHub Actions, and GitHub Pages.
 
@@ -106,7 +106,7 @@ Technical decisions, API limitations, and historical troubleshooting are documen
 - [`007-local-development-setup.md`](./docs/007-local-development-setup.md) - Local Windows PowerShell workspace and virtual environment setup
 - [`008-post-revert-hardening-and-audit.md`](./docs/008-post-revert-hardening-and-audit.md) - Post-revert CI/scraper hardening, ongoing Arctic Shift megathread timeouts & Oct 21 staleness cutoff, and local probe re-verification
 - [`009-reddit-oauth-block.md`](./docs/009-reddit-oauth-block.md) - Reddit `prefs/apps` `HTTP 500` block when attempting to create a personal OAuth `script` app
-- [`010-megathread-audit-and-options-ruled-out.md`](./docs/010-megathread-audit-and-options-ruled-out.md) - Live Reddit megathread check, Arctic Shift monotonic-ID root cause (`#53`/`#84`), FGF Discord RSS outage, and ruled-out alternatives
+- [`010-megathread-audit-and-options-ruled-out.md`](./docs/010-megathread-audit-and-options-ruled-out.md) - Live Reddit megathread check, Arctic Shift monotonic-ID root cause (`#53`/`#84`), FGF Discord/Bluesky RSS status, workflow pause, and ruled-out alternatives
 
 ---
 
